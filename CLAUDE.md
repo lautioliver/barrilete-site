@@ -1,4 +1,4 @@
-# barrilete-kit-lp
+# barrilete-site
 
 La landing de barrilete-kit: HTML estático publicado en Vercel. Inglés en la raíz, español en `es/`; un cambio de texto va en los dos idiomas.
 
