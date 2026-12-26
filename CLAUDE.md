@@ -1,6 +1,6 @@
 # barrilete-site
 
-La landing de barrilete-kit: HTML estático publicado en Vercel. Inglés en la raíz, español en `es/`; un cambio de texto va en los dos idiomas.
+La landing de barrilete-kit: HTML estático publicado en AWS Amplify, en https://barrilete.lautioliver.com. Inglés en la raíz, español en `es/`; un cambio de texto va en los dos idiomas.
 
 ## Changelog y rls.fyi
 
