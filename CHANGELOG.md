@@ -18,6 +18,7 @@ Cada PR que cambia la landing agrega su entrada en `[Sin publicar]`. **Publicar 
 ### Corregido
 
 - **La landing apunta a su dirección nueva, https://barrilete.lautioliver.com.** La anterior en Vercel da 404.
+- **El modo `--small` trae 7 skills, no 6.** Faltaba `bitacora` en la cuenta y en la lista.
 
 ### Quitado
 
