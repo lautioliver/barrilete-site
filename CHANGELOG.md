@@ -4,6 +4,26 @@ Cambios de la landing de barrilete-kit (`index.html`, `docs.html`, `probar.html`
 
 Cada PR que cambia la landing agrega su entrada en `[Sin publicar]`. **Publicar una versión** (lo pide una persona): `[Sin publicar]` pasa a `## [AAAA-MM-DD]` y, después del merge, un agente la publica en [rls.fyi](https://rls.fyi) con la herramienta `publish_release` del servidor `rlsfyi` (`.mcp.json`; la clave sale de `RLSFYI_API_KEY` en el entorno): `project` es `barrilete-kit`, `version` es la fecha, y `summary` y `changes` salen de esa sección. Este archivo es la fuente: rls.fyi publica una copia.
 
+## [Sin publicar]
+
+### Agregado
+
+- **Vista previa al compartir un enlace.** Cada página, en los dos idiomas, lleva etiquetas Open Graph y Twitter card, con una imagen de 1200x630 (`brand/og.png` y `brand/og-es.png`).
+- **`sitemap.xml` y `robots.txt`.** El sitemap lista las seis páginas con su par en el otro idioma.
+
+### Cambiado
+
+- **La landing muestra el kit v3.0.0.** El kit está solo en inglés: se van `--lang es` y los enlaces a los `.es.md` borrados. Se suman las skills `coordinador` y `rotate-room-chat` (17 en total) y la novedad de 3.0.0.
+
+### Corregido
+
+- **La landing apunta a su dirección nueva, https://barrilete.lautioliver.com.** La anterior en Vercel da 404.
+- **El modo `--small` trae 7 skills, no 6.** Faltaba `bitacora` en la cuenta y en la lista.
+
+### Quitado
+
+- **bk shell.** Su repo está archivado: se van la sección, el enlace del menú, las tarjetas del chat y las menciones a los agentes `bk`.
+
 ## [2026-12-17]
 
 ### Agregado
